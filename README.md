@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Colorado
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Colorado, United States, which global-law reads at `united-states/colorado-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Colorado, United States, which global-law reads at `united-states/colorado/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Colorado in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 14,270 decisions from 1891-04-01 to the end of the source (P.2d, P.3d, Colo. App.).
